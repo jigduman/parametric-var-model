@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Cached market data
+data/
+
+# macOS
+.DS_Store
