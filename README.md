@@ -1,6 +1,17 @@
-# Parametric Value-at-Risk Model — Version 1
+# Parametric Value-at-Risk Model
 
 This project implements a variance-covariance VaR model for one long-only stock or ETF portfolio per notebook run. It reports 95% and 99% VaR over 1-day and 10-day horizons and performs a 250-day rolling one-day backtest.
+
+[Author profile](https://github.com/jigduman) · [All projects](https://github.com/jigduman/jigduman/blob/main/PROJECTS.md)
+
+## Repository guide
+
+| File | Purpose |
+| --- | --- |
+| `parametric_var_model.ipynb` | Portfolio inputs, model execution, charts, and reporting |
+| `var_model.py` | Reusable validation, data, risk, and backtest functions |
+| `test_var_model.py` | Deterministic calculation and validation tests |
+| `requirements.txt` | Python dependencies |
 
 ## Run the model
 
@@ -17,7 +28,7 @@ The notebook downloads dividend- and split-adjusted closes from `yfinance`. Set 
 Run:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest discover -s . -p 'test_*.py' -v
 ```
 
 The tests are deterministic and do not require market-data access.
